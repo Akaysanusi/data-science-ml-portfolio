@@ -1,5 +1,5 @@
-# Health Data Science Portfolio
-Statistics graduate | Python, SQL, and Machine Learning for Health | NYSC ICT Instructor
+# Data Science & Machine Learning Portfolio
+Statistics graduate | Python, SQL, and Machine Learning
 
 ## Projects
 

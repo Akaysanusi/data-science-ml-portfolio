@@ -1,5 +1,5 @@
 # Data Science & Machine Learning Portfolio
-Statistics graduate | Python, SQL, and Machine Learning
+Statistics graduate | Python, PostgreSQL, and Machine Learning
 
 ## Projects
 

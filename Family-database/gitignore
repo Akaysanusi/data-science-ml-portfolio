@@ -1,0 +1,5 @@
+# Keep real family data and photos out of Git
+private/
+photos/
+*.dump
+*.backup
